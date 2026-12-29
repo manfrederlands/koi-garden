@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koi Garden: Sort Puzzle</title>
+<meta name="description" content="A calm color sort puzzle. Sort the koi, earn stars, and grow a Japanese garden.">
+<meta property="og:title" content="Koi Garden: Sort Puzzle">
+<meta property="og:description" content="Sort the koi, earn stars, and grow a Japanese garden.">
+<meta property="og:image" content="garden.jpg">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root{--ink:#23382f;--soft:#4f665b;--cream:#fffaf0;--rim:#fff3c4;--leaf:#1c7a45}
+  *{box-sizing:border-box}
+  body{margin:0;color:var(--ink);background:#fff7e3;font:18px/1.55 ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--leaf)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+  header{color:#fff;background:linear-gradient(#ff8a1f,#f0560f);padding:44px 0 92px;text-align:center}
+  header img{width:124px;height:124px;border-radius:28px;border:5px solid #fff;box-shadow:0 7px 0 rgba(122,36,5,.35)}
+  h1{margin:18px 0 6px;line-height:0}
+  h1 svg{width:min(100%,560px);height:auto;overflow:visible}
+  h1 text{font:900 74px "Arial Rounded MT Bold",ui-rounded,"SF Pro Rounded",system-ui,sans-serif;text-anchor:middle;letter-spacing:-.5px;
+    stroke:#7a2405;stroke-width:14px;stroke-linejoin:round;stroke-linecap:round;paint-order:stroke fill}
+  header p{margin:0 auto;max-width:560px;font-size:21px;font-weight:700;text-wrap:balance}
+  .soon{display:inline-block;margin-top:22px;padding:11px 24px;border-radius:99px;background:#fff;color:#8a2f05;font-weight:800;font-size:17px;box-shadow:0 4px 0 rgba(122,36,5,.35)}
+
+  .hero{margin-top:-58px}
+  .hero img{display:block;width:100%;height:auto;border-radius:34px;border:8px solid var(--rim);box-shadow:0 14px 34px rgba(80,50,0,.22)}
+
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:44px 0 10px;padding:0;list-style:none}
+  .shots img{display:block;width:100%;height:auto;border-radius:22px;border:5px solid #fff;box-shadow:0 8px 22px rgba(80,50,0,.18)}
+  @media (max-width:760px){.shots{grid-template-columns:repeat(2,1fr);gap:14px}header{padding-bottom:84px}.hero img{aspect-ratio:1/1;object-fit:cover;border-radius:24px;border-width:6px}}
+
+  section{max-width:680px;margin:0 auto;padding:34px 0 0}
+  h2{font-size:28px;line-height:1.2;margin:0 0 10px}
+  section p{margin:0 0 14px}
+  dl{margin:20px 0 0}
+  dt{font-weight:800;margin-top:18px}
+  dd{margin:3px 0 0;color:var(--soft)}
+  .mail{display:inline-block;margin:4px 0 6px;padding:13px 26px;border-radius:99px;background:linear-gradient(#3fc46c,#25a555);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 4px 0 #157a3c}
+  .mail:focus-visible,a:focus-visible{outline:3px solid #ff8a1f;outline-offset:3px}
+
+  footer{margin-top:56px;padding:26px 0 34px;border-top:3px solid var(--rim);color:var(--soft);font-size:15px;text-align:center}
+  footer a{margin:0 9px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <img src="icon.png" width="124" height="124" alt="Koi Garden app icon">
+    <h1 aria-label="Koi Garden: Sort Puzzle"><svg viewBox="0 0 560 96" aria-hidden="true"><text x="280" y="80" fill="#7a2405">Koi Garden</text><text x="280" y="73" fill="#ffe14a">Koi Garden</text></svg></h1>
+    <p>Sort the koi. Earn stars. Grow a Japanese garden, one season at a time.</p>
+    <span class="soon">Coming soon to the App Store</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero"><img src="garden.jpg" width="1600" height="1080" alt="A garden from the game: a koi pond with a red bridge, a waterfall, a cherry tree and a tea pavilion"></div>
+
+  <ul class="shots">
+    <li><img src="1-sort.jpg" width="640" height="1391" alt="A puzzle where colorful koi are sorted into ponds"></li>
+    <li><img src="2-garden.jpg" width="640" height="1391" alt="The spring garden with eight of ten pieces built"></li>
+    <li><img src="3-seasons.jpg" width="640" height="1391" alt="The finished autumn garden"></li>
+    <li><img src="4-collection.jpg" width="640" height="1391" alt="The koi collection with common, uncommon and rare koi"></li>
+  </ul>
+
+  <section id="support">
+    <h2>Help and contact</h2>
+    <p>Found a bug, stuck on something, or have an idea for the game? Write to us. It helps if you mention your device and which level you are on.</p>
+    <p><a class="mail" href="mailto:hej@ordli.se">hej@ordli.se</a></p>
+    <dl>
+      <dt>I'm out of moves. What now?</dt>
+      <dd>Undo your last moves, use a hint, or add an extra pond to the level. You can also restart a level at any time from the settings.</dd>
+      <dt>Does the game work offline?</dt>
+      <dd>Yes. Your progress is saved on your device.</dd>
+      <dt>Can I move my progress to a new phone?</dt>
+      <dd>The game has no accounts, so progress stays on the device you play on.</dd>
+      <dt>Can I turn play statistics off?</dt>
+      <dd>Yes. Open the settings and use the "Play statistics" switch. It only turns on if you say yes when the game asks.</dd>
+      <dt>How do I start over?</dt>
+      <dd>Open the settings in the game and choose "Reset all progress". This can't be undone.</dd>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="#support">Help and contact</a> <a href="privacy.html">Privacy policy</a></p>
+    <p>© 2026 Manfred Erlandsson AB</p>
+  </div>
+</footer>
+</body>
+</html>
